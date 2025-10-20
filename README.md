@@ -19,7 +19,7 @@ Antes de ejecutar el proyecto, asegúrate de tener instalado:
 
 # Configuración de la Base de Datos
 
-1. Crea una base de datos llamada **BHD** en tu SQL Server. **(el scrip esta en el repositorio)**
+1. Crea una base de datos llamada **BHD** en tu SQL Server. **(el scrip esta en el repositorio)** Script_and_data.sql
 2. Actualiza la cadena de conexión en el archivo:
 3. Ejemplo:
 ```json
