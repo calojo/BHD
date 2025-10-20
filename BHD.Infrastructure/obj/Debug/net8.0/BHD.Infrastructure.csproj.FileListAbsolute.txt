@@ -1,0 +1,15 @@
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\bin\Debug\net8.0\BHD.Infrastructure.deps.json
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\bin\Debug\net8.0\BHD.Infrastructure.dll
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\bin\Debug\net8.0\BHD.Infrastructure.pdb
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\bin\Debug\net8.0\BHD.Core.dll
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\bin\Debug\net8.0\BHD.Core.pdb
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infrastructure.AssemblyInfo.cs
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infr.2D5A4080.Up2Date
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infrastructure.dll
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\refint\BHD.Infrastructure.dll
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\BHD.Infrastructure.pdb
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Infrastructure\obj\Debug\net8.0\ref\BHD.Infrastructure.dll

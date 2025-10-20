@@ -1,0 +1,11 @@
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\bin\Debug\net8.0\BHD.Core.deps.json
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\bin\Debug\net8.0\BHD.Core.dll
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\bin\Debug\net8.0\BHD.Core.pdb
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\BHD.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\BHD.Core.AssemblyInfoInputs.cache
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\BHD.Core.AssemblyInfo.cs
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\BHD.Core.csproj.CoreCompileInputs.cache
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\BHD.Core.dll
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\refint\BHD.Core.dll
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\BHD.Core.pdb
+C:\Users\Juan\OneDrive\Documents\github\BHD\BHD.Core\obj\Debug\net8.0\ref\BHD.Core.dll
